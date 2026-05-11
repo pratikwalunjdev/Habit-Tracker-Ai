@@ -1,0 +1,25 @@
+<h1>Habit Tracker</h1>
+
+<a href="{% url 'create_habit' %}">
+    Add Habit
+</a>
+
+<hr>
+
+{% for habit in habits %}
+
+<div>
+    <h2>{{ habit.title }}</h2>
+
+    <p>
+        {{ habit.description }}
+    </p>
+
+    <p>
+        Streak: {{ habit.streak }}
+    </p>
+</div>
+
+<hr>
+
+{% endfor %}
